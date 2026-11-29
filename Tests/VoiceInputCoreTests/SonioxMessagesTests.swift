@@ -7,7 +7,7 @@ import Testing
         let config = SonioxConfig(languageHints: ["ja", "en"], terms: ["GitHub"])
         let data = try JSONEncoder().encode(config)
         let obj = try #require(try JSONSerialization.jsonObject(with: data) as? [String: Any])
-        #expect(obj["model"] as? String == "stt-rt-v5")
+        #expect(obj["model"] as? String == "stt-rt-v6")
         #expect(obj["audio_format"] as? String == "pcm_s16le")
         #expect(obj["sample_rate"] as? Int == 16000)
         #expect(obj["num_channels"] as? Int == 1)

@@ -12,7 +12,7 @@ public struct SonioxConfig: Encodable, Equatable, Sendable {
         public let terms: [String]
     }
 
-    public let model = "stt-rt-v5"
+    public let model = "stt-rt-v6"
     public let audioFormat = "pcm_s16le"
     public let sampleRate = 16000
     public let numChannels = 1

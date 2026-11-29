@@ -54,7 +54,7 @@ Wispr Flow のような市販の音声入力アプリは月 15 ドル前後か�
 |---|---|
 | 料金 | リアルタイム認識は 1 時間あたり 0.12 ドル（ファイル認識は 0.10 ドル）。従量課金。1 日 2 時間使っても月に約 7 ドル、1 日 30 分なら月に約 2 ドル。 |
 | 課金の単位 | **接続している時間の全体**に課金される（音声を送っていない時間も含む）。録音のたびに接続し、終わったらすぐ閉じる必要がある。 |
-| モデル | `stt-rt-v5` |
+| モデル | `stt-rt-v6` |
 | 接続先 | `wss://stt-rt.soniox.com/transcribe-websocket`。認証は接続時に `Authorization: Bearer <API_KEY>` ヘッダーで行う。 |
 | 最初に送る設定 | `model`、`audio_format`（例 `pcm_s16le`）、`sample_rate`、`num_channels`、`language_hints`（例 `["ja","en"]`）、`language_hints_strict`、`context`、`enable_endpoint_detection` など |
 | 結果の受け取り方 | 結果は単語（トークン）ごとに届き、それぞれ `text` と `is_final` を持つ。`is_final: false` は仮の結果で、後で変わることがある。`is_final: true` は確定した結果で、一度しか送られてこない。 |
@@ -121,7 +121,7 @@ Wispr Flow のような市販の音声入力アプリは月 15 ドル前後か�
 - 設定の例:
   ```json
   {
-    "model": "stt-rt-v5",
+    "model": "stt-rt-v6",
     "audio_format": "pcm_s16le",
     "sample_rate": 16000,
     "num_channels": 1,
